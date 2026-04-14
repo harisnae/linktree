@@ -22,11 +22,6 @@ This template is packed with modern features to give your link page a profession
 *   **EU Compliance Ready:** Includes placeholders for Impressum (Legal Notice) and Privacy Policy modals.
 *   **Customizable:** Easily edit your profile, bio, and social links via a simple JavaScript configuration object.
 
-## Preview
-
-![Desktop Preview](https://picsum.photos/seed/desktop-preview/800/600)
-*(Replace with your actual screenshot)*
-
 ## Getting Started
 
 ### Prerequisites
